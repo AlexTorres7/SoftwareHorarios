@@ -1,0 +1,68 @@
+# Maven
+target/
+*.jar
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Gradle
+.gradle/
+build/
+gradle-wrapper.jar
+
+# Base de datos local
+*.db
+*.sqlite
+*.sqlite3
+
+# Ejecutables compilados
+*.exe
+*.bat
+*.class
+
+# Logs
+*.log
+logs/
+
+# Configuración local
+configfiles.xml
+
+# Metadatos del sistema
+META-INF/MANIFEST.MF
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# IDE temp files
+.classpath.bak
+.project.bak
+
+# Credenciales y secretos
+.env
+.env.local
+secrets.properties
+credentials.json

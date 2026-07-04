@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.escuela.horarios.ui.controller.MainController">
+
+    <top>
+        <BorderPane style="-fx-padding: 15;">
+            <left>
+                <Label text="Gestión de Horarios"
+                       style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </left>
+            <right>
+                <Button fx:id="btnAyuda" text="❓ Ayuda" style="-fx-font-size: 12px;"/>
+            </right>
+        </BorderPane>
+    </top>
+
+    <center>
+        <TabPane fx:id="tabPane" tabClosingPolicy="UNAVAILABLE">
+            <Tab text="Licenciaturas" fx:id="tabLicenciaturas"/>
+            <Tab text="Materias" fx:id="tabMaterias"/>
+            <Tab text="Maestros" fx:id="tabMaestros"/>
+            <Tab text="Asignación" fx:id="tabAsignacion"/>
+        </TabPane>
+    </center>
+
+</BorderPane>

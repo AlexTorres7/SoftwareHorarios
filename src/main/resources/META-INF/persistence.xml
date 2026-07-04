@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+                                 https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
+             version="3.0">
+
+    <persistence-unit name="horariosPU" transaction-type="RESOURCE_LOCAL">
+
+        <class>com.escuela.horarios.model.Licenciatura</class>
+        <class>com.escuela.horarios.model.Materia</class>
+        <class>com.escuela.horarios.model.Maestro</class>
+        <class>com.escuela.horarios.model.DisponibilidadSlot</class>
+        <class>com.escuela.horarios.model.MaestroMateria</class>
+
+        <properties>
+            <!-- Driver de SQLite -->
+            <property name="jakarta.persistence.jdbc.driver" value="org.sqlite.JDBC"/>
+            <!-- OJO: la URL real (ruta del archivo .db) la fija JpaUtil en tiempo
+                 de ejecución, apuntando a la carpeta del usuario. Este valor es
+                 sólo un fallback. -->
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:sqlite:horarios.db"/>
+
+            <!-- Dialecto de SQLite (viene de hibernate-community-dialects) -->
+            <property name="hibernate.dialect" value="org.hibernate.community.dialect.SQLiteDialect"/>
+
+            <!-- Crea/actualiza el esquema automáticamente a partir de las entidades -->
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+
+            <!-- Poner en true si quieres ver el SQL en consola durante desarrollo -->
+            <property name="hibernate.show_sql" value="false"/>
+            <property name="hibernate.format_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>

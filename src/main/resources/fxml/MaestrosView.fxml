@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.escuela.horarios.ui.controller.MaestrosController">
+
+    <top>
+        <HBox spacing="10" style="-fx-padding: 10;">
+            <Label text="Maestros" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="btnAgregar" text="+ Agregar" style="-fx-font-size: 12px;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaMaestros">
+            <columns>
+                <TableColumn text="ID" prefWidth="50" fx:id="colId"/>
+                <TableColumn text="Nombre" prefWidth="220" fx:id="colNombre"/>
+                <TableColumn text="Horas contrato" prefWidth="110" fx:id="colHorasContrato"/>
+                <TableColumn text="Horas asignadas" prefWidth="120" fx:id="colHorasAsignadas"/>
+                <TableColumn text="Disponibilidad" prefWidth="260" fx:id="colDisponibilidad"/>
+                <TableColumn text="Acciones" prefWidth="150" fx:id="colAcciones"/>
+            </columns>
+        </TableView>
+    </center>
+
+</BorderPane>

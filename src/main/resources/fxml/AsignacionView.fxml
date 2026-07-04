@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.escuela.horarios.ui.controller.AsignacionController">
+
+    <top>
+        <VBox spacing="10" style="-fx-padding: 10;">
+            <Label text="Asignación de Materias a Maestro" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Maestro:"/>
+                <ComboBox fx:id="cmbMaestro" prefWidth="250"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="Filtrar por licenciatura:"/>
+                <ComboBox fx:id="cmbLicenciatura" prefWidth="220"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="15" style="-fx-padding: 10;">
+            <VBox spacing="8" HBox.hgrow="ALWAYS">
+                <Label text="Materias disponibles"/>
+                <ListView fx:id="listDisponibles" VBox.vgrow="ALWAYS"/>
+            </VBox>
+
+            <VBox spacing="10" alignment="CENTER">
+                <Button fx:id="btnAsignar" text="→" style="-fx-font-size: 16px; -fx-min-width: 40px;"/>
+                <Button fx:id="btnQuitar" text="←" style="-fx-font-size: 16px; -fx-min-width: 40px;"/>
+            </VBox>
+
+            <VBox spacing="8" HBox.hgrow="ALWAYS">
+                <Label text="Materias asignadas"/>
+                <ListView fx:id="listAsignadas" VBox.vgrow="ALWAYS"/>
+            </VBox>
+        </HBox>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" style="-fx-padding: 10;" alignment="CENTER_RIGHT">
+            <Label fx:id="lblEstado" style="-fx-text-fill: #2e7d32;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="btnDescargarExcel" text="📥 Descargar Excel" style="-fx-font-size: 12px;"/>
+            <Button fx:id="btnGuardar" text="✓ Guardar relación" style="-fx-font-size: 12px;"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

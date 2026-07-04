@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.escuela.horarios.ui.controller.MateriasController">
+
+    <top>
+        <VBox spacing="10" style="-fx-padding: 10;">
+            <HBox spacing="10">
+                <Label text="Materias" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="btnAgregar" text="+ Agregar" style="-fx-font-size: 12px;"/>
+            </HBox>
+            <HBox spacing="10">
+                <Label text="Filtrar por licenciatura:"/>
+                <ComboBox fx:id="cmbLicenciatura" prefWidth="200"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaMaterias">
+            <columns>
+                <TableColumn text="ID" prefWidth="50" fx:id="colId"/>
+                <TableColumn text="Nombre" prefWidth="250" fx:id="colNombre"/>
+                <TableColumn text="Licenciatura" prefWidth="200" fx:id="colLicenciatura"/>
+                <TableColumn text="Acciones" prefWidth="150" fx:id="colAcciones"/>
+            </columns>
+        </TableView>
+    </center>
+
+</BorderPane>
